@@ -1,12 +1,11 @@
 
-from django.contrib import admin
 from django.urls import path
-from store import views
-urlpatterns = [
-    path('admin/', admin.site.urls),
-     path ('home/', views.home),
-      path ('about/', views.about),
-       path ('contact/', views.contact),
-         path ('gallery/', views.gallery),
+from . import views
 
+urlpatterns = [
+    path('home/', views.home, name='home'),
+    path('about/', views.about, name='about'),
+    path('contact/', views.contact, name='contact'),
+    path('gallery/', views.gallery, name='gallery'),
+    path('services/', views.services, name='services'),
 ]
